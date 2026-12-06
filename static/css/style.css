@@ -528,3 +528,56 @@ a { color: inherit; text-decoration: none; }
     .nav-links a:not(.nav-cta) { display: none; }
     .hero { padding: 3rem 1rem 2rem; }
 }
+
+/* ------------------------------------------------------------------ */
+/* Legal pages                                                         */
+/* ------------------------------------------------------------------ */
+
+.legal-section {
+    padding: 4rem 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.legal-container {
+    width: 100%;
+    max-width: 720px;
+    text-align: center;
+}
+
+.legal-header { margin-bottom: 2rem; }
+
+.legal-title {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    color: var(--ink);
+    margin: 1rem 0 0.5rem;
+}
+
+.legal-updated {
+    font-size: 0.9rem;
+    color: var(--ink-muted);
+}
+
+.legal-card {
+    background: var(--paper-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 2rem 2.5rem;
+    text-align: center;
+}
+
+.legal-card h2 {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    color: var(--ink);
+    margin: 1.75rem 0 0.5rem;
+}
+
+.legal-card h2:first-child { margin-top: 0; }
+
+.legal-card p {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--ink-soft);
+}
